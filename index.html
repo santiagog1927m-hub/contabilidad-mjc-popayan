@@ -160,7 +160,7 @@
 
                 <div class="bg-white rounded-2xl p-5 shadow-sm border-l-4 border-finance-out flex items-center justify-between">
                     <div>
-                        <p class="text-xs font-semibold text-carmel-light uppercase tracking-wider">Total Egresos</p>
+                        <p class="text-xs font-semibold text-carmel-light uppercase tracking-wider">Total Gastos</p>
                         <p id="kpi-egresos" class="text-2xl font-bold text-finance-out mt-1">$0</p>
                     </div>
                     <div class="h-11 w-11 rounded-full bg-finance-outBg text-finance-out flex items-center justify-center text-lg">
@@ -170,7 +170,7 @@
 
                 <div class="bg-white rounded-2xl p-5 shadow-sm border-l-4 border-finance-bal flex items-center justify-between">
                     <div>
-                        <p class="text-xs font-semibold text-carmel-light uppercase tracking-wider">Saldo en Caja</p>
+                        <p class="text-xs font-semibold text-carmel-light uppercase tracking-wider">Total Saldo</p>
                         <p id="kpi-saldo" class="text-2xl font-bold text-finance-bal mt-1">$0</p>
                     </div>
                     <div class="h-11 w-11 rounded-full bg-finance-balBg text-finance-bal flex items-center justify-center text-lg">
@@ -180,7 +180,7 @@
 
                 <div class="bg-white rounded-2xl p-5 shadow-sm border-l-4 border-carmel-gold flex items-center justify-between">
                     <div>
-                        <p class="text-xs font-semibold text-carmel-light uppercase tracking-wider">Aportes Miembros</p>
+                        <p class="text-xs font-semibold text-carmel-light uppercase tracking-wider">Aportes</p>
                         <p id="kpi-aportes" class="text-2xl font-bold text-carmel-dark mt-1">$0</p>
                     </div>
                     <div class="h-11 w-11 rounded-full bg-carmel-cream text-carmel-gold flex items-center justify-center text-lg">
@@ -195,7 +195,7 @@
                 <div class="lg:col-span-2 bg-white rounded-2xl p-5 shadow-sm border border-carmel-sand">
                     <div class="flex items-center justify-between mb-4">
                         <h2 class="text-base font-bold text-carmel-dark flex items-center gap-2">
-                            <i class="fa-solid fa-chart-column text-carmel-gold"></i> Ingresos vs. Egresos por Mes
+                            <i class="fa-solid fa-chart-column text-carmel-gold"></i> Ingresos vs Gastos por Mes
                         </h2>
                         <button onclick="openMovimientoModal()" class="text-xs bg-carmel-main hover:bg-carmel-dark text-white px-3 py-1.5 rounded-lg font-medium transition flex items-center gap-1.5">
                             <i class="fa-solid fa-plus"></i> Nuevo Movimiento
@@ -217,7 +217,7 @@
 
                     <div class="bg-white rounded-2xl p-5 shadow-sm border border-carmel-sand">
                         <h3 class="text-sm font-bold text-carmel-dark mb-3 flex items-center gap-2">
-                            <span class="w-2.5 h-2.5 rounded-full bg-finance-out"></span> Egresos por Categoría
+                            <span class="w-2.5 h-2.5 rounded-full bg-finance-out"></span> Gastos por Categoría
                         </h3>
                         <div id="cat-egresos-list" class="space-y-2 text-sm"></div>
                     </div>
@@ -232,7 +232,7 @@
             <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-carmel-sand flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div>
                     <h2 class="text-lg font-bold text-carmel-dark">Libro de Caja</h2>
-                    <p class="text-xs text-carmel-light">Registra ingresos, egresos y adjunta la foto de la factura o enlace de Google Drive.</p>
+                    <p class="text-xs text-carmel-light">Registra ingresos, gastos y adjunta la foto de la factura</p>
                 </div>
                 <div class="flex flex-wrap items-center gap-2">
                     <input type="text" id="filter-search" oninput="renderMovimientos()" placeholder="Buscar concepto o responsable..." class="text-sm px-3 py-2 rounded-xl border border-carmel-sand bg-carmel-cream/40 focus:outline-none focus:border-carmel-gold">
@@ -372,7 +372,9 @@
     <!-- FOOTER -->
     <footer class="bg-carmel-sand/60 border-t border-carmel-sand py-4 mt-8">
         <div class="max-w-7xl mx-auto px-4 text-center text-xs text-carmel-light">
-            Movimiento Juvenil Carmelitano Popayán (MJC) • Datos protegidos y sincronizados en la nube.
+            Movimiento Juvenil Carmelitano Popayán (MJC) Datos protegidos y sincronizados en la nube 
+            <p>© 2026 Santiago Gomez</p>
+            
         </div>
     </footer>
 
