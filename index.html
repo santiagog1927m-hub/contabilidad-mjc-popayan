@@ -543,11 +543,18 @@
 
         // ============================================================
         // CONFIGURACIÓN DE BASE DE DATOS EN LA NUBE (FIREBASE)
-        // Si lo subes a GitHub Pages, reemplaza estas dos líneas
-        // por tu propio appId y firebaseConfig.
+        // Proyecto: mjc-popayan-economia
         // ============================================================
-        const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
-        const firebaseConfig = JSON.parse(__firebase_config);
+        const appId = 'mjc-popayan-economia';
+        const firebaseConfig = {
+            apiKey: "AIzaSyAJcUjJ9nLIntAxS-A4589PHvpTRZdpvMY",
+            authDomain: "mjc-popayan-economia.firebaseapp.com",
+            projectId: "mjc-popayan-economia",
+            storageBucket: "mjc-popayan-economia.firebasestorage.app",
+            messagingSenderId: "217088419688",
+            appId: "1:217088419688:web:2bc1e638869a43b66118dd",
+            measurementId: "G-9XZB4692BK"
+        };
         const app = initializeApp(firebaseConfig);
         const db = getFirestore(app);
         const auth = getAuth(app);
