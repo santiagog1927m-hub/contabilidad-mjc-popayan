@@ -1092,8 +1092,9 @@
             modal.classList.remove('hidden');
             modal.classList.add('flex');
             document.getElementById('confirm-ok-btn').onclick = () => {
+                const action = confirmCallback;
                 closeConfirmModal();
-                if (confirmCallback) confirmCallback();
+                if (action) action();
             };
         };
 
