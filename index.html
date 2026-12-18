@@ -1053,12 +1053,16 @@
                 "Eliminar movimiento",
                 "¿Estás seguro de eliminar este registro del libro de caja?",
                 async () => {
-                    if (!currentUser) return;
+                    if (!currentUser) {
+                        showToast("Esperando conexión con la nube...");
+                        return;
+                    }
                     try {
                         const movDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'movimientos', String(id));
                         await deleteDoc(movDocRef);
                         showToast("Movimiento eliminado de la nube");
-                    } catch {
+                    } catch (err) {
+                        console.error("Error al eliminar movimiento:", err);
                         showToast("Error al eliminar el movimiento");
                     }
                 }
@@ -1160,7 +1164,7 @@
                         <td class="px-3 py-2.5 text-right font-bold text-carmel-dark bg-carmel-cream/40 whitespace-nowrap">${formatCOP(totalPersona)}</td>
                         <td class="px-2 py-2.5 text-center font-semibold text-finance-bal bg-carmel-cream/40">${mesesAlDia}/12</td>
                         <td class="px-2 py-2.5 text-center">
-                            <button onclick="deleteMiembro('${mb.id}')" class="text-carmel-light hover:text-finance-out transition" title="Eliminar integrante">
+                            <button type="button" onclick="deleteMiembro('${mb.id}')" class="p-2 text-carmel-light hover:text-finance-out rounded-lg hover:bg-finance-outBg transition" title="Eliminar integrante">
                                 <i class="fa-solid fa-trash-can"></i>
                             </button>
                         </td>
@@ -1234,12 +1238,16 @@
                 "Eliminar integrante",
                 "¿Deseas quitar a esta persona de la tabla de aportes?",
                 async () => {
-                    if (!currentUser) return;
+                    if (!currentUser) {
+                        showToast("Esperando conexión con la nube...");
+                        return;
+                    }
                     try {
                         const mbDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'miembros', String(id));
                         await deleteDoc(mbDocRef);
                         showToast("Integrante eliminado de la nube");
-                    } catch {
+                    } catch (err) {
+                        console.error("Error al eliminar integrante:", err);
                         showToast("Error al eliminar el integrante");
                     }
                 }
